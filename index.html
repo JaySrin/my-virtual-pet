@@ -3,30 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Virtual Pet</title>
+    <title>My Virtual Puppy Palace</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<div id="adoption-screen" class="overlay">
-    <div class="modal">
-        <h2>Adopt a Puppy</h2>
-        <p>Choose your new best friend:</p>
-        <div class="choice-container">
-            <button onclick="adopt('Goldie', 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=200&q=80', 'A loyal Golden Retriever who loves belly rubs.')">🐶<br>Goldie</button>
-            <button onclick="adopt('Coco', 'https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=200&q=80', 'A tiny, energetic Poodle who loves to play.')">🐩<br>Coco</button>
-            <button onclick="adopt('Buster', 'https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=200&q=80', 'A chill Bulldog who enjoys long naps.')">🐕<br>Buster</button>
+    <div id="adoption-screen" class="overlay">
+        <div class="modal">
+            <h2>Adopt a Puppy</h2>
+            <p>Choose your new best friend:</p>
+            <div class="choice-container">
+                <button onclick="adopt('Goldie', 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=200&q=80', 'A loyal Golden Retriever who loves belly rubs.')">🐶<br>Goldie</button>
+                <button onclick="adopt('Coco', 'https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=200&q=80', 'A tiny, energetic Poodle who loves to play.')">🐩<br>Coco</button>
+                <button onclick="adopt('Buster', 'https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=200&q=80', 'A chill Bulldog who enjoys long naps.')">🐕<br>Buster</button>
+            </div>
         </div>
     </div>
-</div>
-
 
     <div class="game-container">
         <h1>🐾 <span id="pet-name-display">Virtual Pet</span></h1>
         
         <div id="display-area">
+            <div id="pet-visual"></div>
             <p id="game-text">Welcome! Your pet is waiting...</p>
-            <div id="pet-visual">✨</div>
+        </div>
+
+        <div class="xp-container">
+            <p>Next Level Progress:</p>
+            <div class="progress-bg">
+                <div id="xp-bar" class="progress-fill"></div>
+            </div>
         </div>
 
         <div class="stats-panel">
@@ -36,20 +41,19 @@
             <div class="stat">Level: <span id="level">1</span></div>
         </div>
 
-
-<div class="room-selector">
-    <p>Change Environment:</p>
-    <button onclick="changeRoom('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800')">🏠 Living Room</button>
-    <button onclick="changeRoom('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=800')">🌲 Forest</button>
-    <button onclick="changeRoom('https://images.unsplash.com/photo-1470252649358-96949c73eef4?q=80&w=800')">☀️ Meadow</button>
-</div>
-
         <div class="controls">
             <button onclick="interact('feed')">🍕 Feed</button>
             <button onclick="interact('play')">🎾 Play</button>
             <button onclick="interact('sleep')">😴 Sleep</button>
         </div>
+
+        <div class="room-selector">
+            <p>Change Environment:</p>
+            <button onclick="changeRoom('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800')">🏠 Living Room</button>
+            <button onclick="changeRoom('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=800')">🌲 Forest</button>
+            <button onclick="changeRoom('https://images.unsplash.com/photo-1470252649358-96949c73eef4?q=80&w=800')">☀️ Meadow</button>
+        </div>
     </div>
-     <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
