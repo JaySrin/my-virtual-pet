@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Virtual Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="adoption-screen" class="overlay">
+        <div class="modal">
+            <h2>Pick a New Friend</h2>
+            <p>Select your low-maintenance companion:</p>
+            <div class="choice-container">
+                <button onclick="adopt('Cloudy', '☁️', 'A sentient cloud who loves high-fives.')">☁️<br>Cloudy</button>
+                <button onclick="adopt('Mochi', '🐹', 'A round hamster who smells like strawberries.')">🐹<br>Mochi</button>
+                <button onclick="adopt('Spark', '🐲', 'A tiny dragon who breathes glitter.')">🐲<br>Spark</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-container">
+        <h1>🐾 <span id="pet-name-display">Virtual Pet</span></h1>
+        
+        <div id="display-area">
+            <p id="game-text">Welcome! Your pet is waiting...</p>
+            <div id="pet-visual">✨</div>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat">Hunger: <span id="hunger">100</span>%</div>
+            <div class="stat">Energy: <span id="energy">100</span>%</div>
+            <div class="stat">Happiness: <span id="happiness">100</span>%</div>
+            <div class="stat">Level: <span id="level">1</span></div>
+        </div>
+
+        <div class="controls">
+            <button onclick="interact('feed')">🍕 Feed</button>
+            <button onclick="interact('play')">🎾 Play</button>
+            <button onclick="interact('sleep')">😴 Sleep</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
