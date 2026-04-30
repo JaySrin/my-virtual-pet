@@ -1,14 +1,24 @@
+
 let stats = { hunger: 100, energy: 100, happiness: 100, level: 1 };
 let petEmoji = "✨";
-
-function adopt(name, emoji, description) {
-    petEmoji = emoji;
+function adopt(name, imageURL, description) {
     document.getElementById('pet-name-display').innerText = name;
-    document.getElementById('pet-visual').innerText = emoji;
+    // Set the pet image
+    document.getElementById('pet-visual').innerText = ""; // Clear emoji
+    document.getElementById('pet-visual').style.backgroundImage = `url('${imageURL}')`;
     document.getElementById('game-text').innerText = description;
     
-    // Hide the adoption screen
     document.getElementById('adoption-screen').style.display = 'none';
+}
+
+
+function changeRoom(imageURL) {
+    const displayArea = document.getElementById('display-area');
+    // We set the background image directly
+    displayArea.style.backgroundImage = "url('" + imageURL + "')";
+    
+    // Feedback to show the click worked
+    document.getElementById('game-text').innerText = "Moving to a new cozy spot...";
 }
 
 function updateDisplay() {
@@ -40,3 +50,7 @@ setInterval(() => {
     stats.happiness = Math.max(0, stats.happiness - 1);
     updateDisplay();
 }, 10000);
+
+
+
+
